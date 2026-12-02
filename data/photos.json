@@ -1,1 +1,386 @@
-[]
+[
+  {
+    "id": "commons-55319479",
+    "file": "People on beach, Cotonou.jpg",
+    "author": "Prillytee",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "words": [
+      "people",
+      "beach"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:People_on_beach,_Cotonou.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d5/People_on_beach%2C_Cotonou.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-03",
+    "sha1": "8ff89d4a0709fa5cd07b97a29579f9849b0ed32e",
+    "review": "auto-candidate"
+  },
+  {
+    "id": "commons-114552813",
+    "file": "People on the beach - geograph.org.uk - 3110578.jpg",
+    "author": "DS Pugh",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "words": [
+      "people",
+      "beach"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:People_on_the_beach_-_geograph.org.uk_-_3110578.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/de/People_on_the_beach_-_geograph.org.uk_-_3110578.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-03",
+    "sha1": "3bc5f399a7a94b3eb4d11bb35c356441551abf4a",
+    "review": "auto-candidate"
+  },
+  {
+    "id": "commons-125707626",
+    "file": "People on Gyllyngvase Beach Falmouth - geograph.org.uk - 4020694.jpg",
+    "author": "Rod Allday",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "words": [
+      "people",
+      "beach"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:People_on_Gyllyngvase_Beach_Falmouth_-_geograph.org.uk_-_4020694.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/cf/People_on_Gyllyngvase_Beach_Falmouth_-_geograph.org.uk_-_4020694.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-03",
+    "sha1": "24176c62465b3de6fb9ec4e49c3439021e06cf9e",
+    "review": "auto-candidate"
+  },
+  {
+    "id": "commons-139891770",
+    "file": "People on Crosby Beach - geograph.org.uk - 5650710.jpg",
+    "author": "Rob Purvis",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "words": [
+      "people",
+      "beach"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:People_on_Crosby_Beach_-_geograph.org.uk_-_5650710.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/53/People_on_Crosby_Beach_-_geograph.org.uk_-_5650710.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-03",
+    "sha1": "cde8a733fecfbb71d57864a1a4a1345d2bba7d0f",
+    "review": "auto-candidate"
+  },
+  {
+    "id": "commons-178424796",
+    "file": "A teacher and his students in a classroom at a high school in Salamiyah, Syria, 1980s.jpg",
+    "author": "Unknown author Unknown author",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:A_teacher_and_his_students_in_a_classroom_at_a_high_school_in_Salamiyah,_Syria,_1980s.jpg",
+    "words": [
+      "people",
+      "classroom"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:A_teacher_and_his_students_in_a_classroom_at_a_high_school_in_Salamiyah,_Syria,_1980s.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/68/A_teacher_and_his_students_in_a_classroom_at_a_high_school_in_Salamiyah%2C_Syria%2C_1980s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-03",
+    "sha1": "121506c33b78c03ae673c5af9a615e08e1803e40",
+    "review": "auto-candidate"
+  },
+  {
+    "id": "commons-18185714",
+    "file": "Blond woman on a Purple dress on stairs 01.jpg",
+    "author": "Beercha",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "words": [
+      "people",
+      "stairs"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Blond_woman_on_a_Purple_dress_on_stairs_01.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Blond_woman_on_a_Purple_dress_on_stairs_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-03",
+    "sha1": "70a4341878272903c5a88646cfea49f8c9fd021f",
+    "review": "auto-candidate"
+  },
+  {
+    "id": "commons-40590894",
+    "file": "People on stairs of main gate of Badshahi Mosque.jpg",
+    "author": "NoorFatimaSultanKhan",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "words": [
+      "people",
+      "stairs"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:People_on_stairs_of_main_gate_of_Badshahi_Mosque.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/ca/People_on_stairs_of_main_gate_of_Badshahi_Mosque.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-03",
+    "sha1": "f48126cbe682c8ccf6a6c3f96f06fde6a621e1de",
+    "review": "auto-candidate"
+  },
+  {
+    "id": "commons-79162930",
+    "file": "Crowd of people at Bloedel-Donovan Lumber Mills employees picnic, July 22, 1922 (INDOCC 1258).jpg",
+    "author": "Sandison",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Crowd_of_people_at_Bloedel-Donovan_Lumber_Mills_employees_picnic,_July_22,_1922_(INDOCC_1258).jpg",
+    "words": [
+      "people",
+      "picnic"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Crowd_of_people_at_Bloedel-Donovan_Lumber_Mills_employees_picnic,_July_22,_1922_(INDOCC_1258).jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Crowd_of_people_at_Bloedel-Donovan_Lumber_Mills_employees_picnic%2C_July_22%2C_1922_%28INDOCC_1258%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-03",
+    "sha1": "441d5b2f06b4fdb7dd8538f375c283276ec56db6",
+    "review": "auto-candidate"
+  },
+  {
+    "id": "commons-27495629",
+    "file": "Program Evaluation Workshop tables and people in Budapest.JPG",
+    "author": "Kippelboy",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "words": [
+      "people",
+      "workshop"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Program_Evaluation_Workshop_tables_and_people_in_Budapest.JPG",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Program_Evaluation_Workshop_tables_and_people_in_Budapest.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-03",
+    "sha1": "f4acc066505a7495211ff9d52d2bbabb08c29e26",
+    "review": "auto-candidate"
+  },
+  {
+    "id": "commons-193419473",
+    "file": "People during the photowalk of From Shot to Story Workshop 05.jpg",
+    "author": "دنيا",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:People_during_the_photowalk_of_From_Shot_to_Story_Workshop_05.jpg",
+    "words": [
+      "people",
+      "workshop"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:People_during_the_photowalk_of_From_Shot_to_Story_Workshop_05.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f3/People_during_the_photowalk_of_From_Shot_to_Story_Workshop_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-03",
+    "sha1": "f8fbb6b80682070e3b736a78a0b7c343c9df00f9",
+    "review": "auto-candidate"
+  },
+  {
+    "id": "commons-193419475",
+    "file": "People during the photowalk of From Shot to Story Workshop 06.jpg",
+    "author": "دنيا",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:People_during_the_photowalk_of_From_Shot_to_Story_Workshop_06.jpg",
+    "words": [
+      "people",
+      "workshop"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:People_during_the_photowalk_of_From_Shot_to_Story_Workshop_06.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/fc/People_during_the_photowalk_of_From_Shot_to_Story_Workshop_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-03",
+    "sha1": "4a53022325a0f8db8820c1f8c080153f4abbd63e",
+    "review": "auto-candidate"
+  },
+  {
+    "id": "commons-193419476",
+    "file": "People during the photowalk of From Shot to Story Workshop 04.jpg",
+    "author": "دنيا",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:People_during_the_photowalk_of_From_Shot_to_Story_Workshop_04.jpg",
+    "words": [
+      "people",
+      "workshop"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:People_during_the_photowalk_of_From_Shot_to_Story_Workshop_04.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/ea/People_during_the_photowalk_of_From_Shot_to_Story_Workshop_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-03",
+    "sha1": "5e52fda81ef043c73d633679c461ca05027a70e6",
+    "review": "auto-candidate"
+  },
+  {
+    "id": "commons-14282549",
+    "file": "Information Shop for Young People - Broadway - geograph.org.uk - 1532910.jpg",
+    "author": "Betty Longbottom",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "words": [
+      "people",
+      "shop"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Information_Shop_for_Young_People_-_Broadway_-_geograph.org.uk_-_1532910.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Information_Shop_for_Young_People_-_Broadway_-_geograph.org.uk_-_1532910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-03",
+    "sha1": "495053b81ba41adc065902fe159edca8b1e329c2",
+    "review": "auto-candidate"
+  },
+  {
+    "id": "commons-74943373",
+    "file": "Local People Outside Coffee Shop, Baghdad, 1916-1919.jpg",
+    "author": "Lionel Knox Trezise",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Local_People_Outside_Coffee_Shop,_Baghdad,_1916-1919.jpg",
+    "words": [
+      "people",
+      "shop"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Local_People_Outside_Coffee_Shop,_Baghdad,_1916-1919.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/30/Local_People_Outside_Coffee_Shop%2C_Baghdad%2C_1916-1919.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-03",
+    "sha1": "8f3d67e0ebee9f132d2a84d088cefb032ab522d7",
+    "review": "auto-candidate"
+  },
+  {
+    "id": "commons-112847655",
+    "file": "Cafe in the Winter Gardens, People's Palace Glasgow (geograph 3190893).jpg",
+    "author": "Jim Barton",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "words": [
+      "people",
+      "cafe"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Cafe_in_the_Winter_Gardens,_People%27s_Palace_Glasgow_(geograph_3190893).jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Cafe_in_the_Winter_Gardens%2C_People%27s_Palace_Glasgow_%28geograph_3190893%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-03",
+    "sha1": "bc6ce0fe491f5bf51aca65407411951a1b707814",
+    "review": "auto-candidate"
+  },
+  {
+    "id": "commons-130670710",
+    "file": "The People's Kitchen, Wellington Street, NE1 - geograph.org.uk - 4630465.jpg",
+    "author": "Mike Quinn",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "words": [
+      "people",
+      "kitchen"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:The_People%27s_Kitchen,_Wellington_Street,_NE1_-_geograph.org.uk_-_4630465.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/05/The_People%27s_Kitchen%2C_Wellington_Street%2C_NE1_-_geograph.org.uk_-_4630465.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-03",
+    "sha1": "0e9395e1253e9d2901b87a883a053bbe29769dd3",
+    "review": "auto-candidate"
+  },
+  {
+    "id": "commons-130670724",
+    "file": "The People's Kitchen, Wellington Street, NE1 (2) - geograph.org.uk - 4630468.jpg",
+    "author": "Mike Quinn",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "words": [
+      "people",
+      "kitchen"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:The_People%27s_Kitchen,_Wellington_Street,_NE1_(2)_-_geograph.org.uk_-_4630468.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/29/The_People%27s_Kitchen%2C_Wellington_Street%2C_NE1_%282%29_-_geograph.org.uk_-_4630468.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-03",
+    "sha1": "2e16d3c717d5a59a709846b80d1aa1d700dae3b6",
+    "review": "auto-candidate"
+  },
+  {
+    "id": "commons-99367926",
+    "file": "Women working in office. - DPLA - c39139a34a02f012f04e09d9671c93da.jpg",
+    "author": "Unknown",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Women_working_in_office._-_DPLA_-_c39139a34a02f012f04e09d9671c93da.jpg",
+    "words": [
+      "work",
+      "office"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Women_working_in_office._-_DPLA_-_c39139a34a02f012f04e09d9671c93da.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/62/Women_working_in_office._-_DPLA_-_c39139a34a02f012f04e09d9671c93da.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-03",
+    "sha1": "77871a3a42929f7f9bf34c6bdfee904e9b577fbd",
+    "review": "auto-candidate"
+  },
+  {
+    "id": "commons-158110552",
+    "file": "23 0061789 Convair Negative Image - Convair employee working in office (54052259151).jpg",
+    "author": "San Diego Air & Space Museum Archives",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:23_0061789_Convair_Negative_Image_-_Convair_employee_working_in_office_(54052259151).jpg",
+    "words": [
+      "work",
+      "office"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:23_0061789_Convair_Negative_Image_-_Convair_employee_working_in_office_(54052259151).jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3e/23_0061789_Convair_Negative_Image_-_Convair_employee_working_in_office_%2854052259151%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-03",
+    "sha1": "151a091e02b4b58ba55c276cc27b6b3fa2c6e88d",
+    "review": "auto-candidate"
+  },
+  {
+    "id": "commons-158131087",
+    "file": "23 0049524 Convair Negative Image - Convair employees working in office area (53867506953).jpg",
+    "author": "San Diego Air & Space Museum Archives",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:23_0049524_Convair_Negative_Image_-_Convair_employees_working_in_office_area_(53867506953).jpg",
+    "words": [
+      "work",
+      "office"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:23_0049524_Convair_Negative_Image_-_Convair_employees_working_in_office_area_(53867506953).jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/29/23_0049524_Convair_Negative_Image_-_Convair_employees_working_in_office_area_%2853867506953%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-03",
+    "sha1": "d825bbb48194d03f67503953b4797f224015cedd",
+    "review": "auto-candidate"
+  },
+  {
+    "id": "commons-158135778",
+    "file": "23 0049525 Convair Negative Image - Convair employees working in office area (53867669955).jpg",
+    "author": "San Diego Air & Space Museum Archives",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:23_0049525_Convair_Negative_Image_-_Convair_employees_working_in_office_area_(53867669955).jpg",
+    "words": [
+      "work",
+      "office"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:23_0049525_Convair_Negative_Image_-_Convair_employees_working_in_office_area_(53867669955).jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/1e/23_0049525_Convair_Negative_Image_-_Convair_employees_working_in_office_area_%2853867669955%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-03",
+    "sha1": "d7eb089adccec3083c9343b9998cc6c4867fa6d2",
+    "review": "auto-candidate"
+  },
+  {
+    "id": "commons-16732066",
+    "file": "Students in a computer lab.jpg",
+    "author": "University of Salford Press Office",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "words": [
+      "student",
+      "computer"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Students_in_a_computer_lab.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/75/Students_in_a_computer_lab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-03",
+    "sha1": "27b79bbf9687e42dc7cf388dc9db23a807ea3465",
+    "review": "auto-candidate"
+  },
+  {
+    "id": "commons-160011211",
+    "file": "UI mathematics student using a computer, Laporan Pimpinan Universitas Indonesia Tahun 1982 (1983), p118.jpg",
+    "author": "Department of Education and Culture, University of Indonesia",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:UI_mathematics_student_using_a_computer,_Laporan_Pimpinan_Universitas_Indonesia_Tahun_1982_(1983),_p118.jpg",
+    "words": [
+      "student",
+      "computer"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:UI_mathematics_student_using_a_computer,_Laporan_Pimpinan_Universitas_Indonesia_Tahun_1982_(1983),_p118.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/13/UI_mathematics_student_using_a_computer%2C_Laporan_Pimpinan_Universitas_Indonesia_Tahun_1982_%281983%29%2C_p118.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-03",
+    "sha1": "df142ddd5f9a36fc63aa648122e951c54a8d0d66",
+    "review": "auto-candidate"
+  },
+  {
+    "id": "commons-116850180",
+    "file": "People waiting for buses.jpg",
+    "author": "Juliegwen",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "words": [
+      "wait",
+      "bus"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:People_waiting_for_buses.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/People_waiting_for_buses.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-03",
+    "sha1": "22680618d2506432355c86c5617725fbc57fa209",
+    "review": "auto-candidate"
+  }
+]
