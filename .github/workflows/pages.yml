@@ -1,0 +1,72 @@
+name: Refresh study bank and deploy Pages
+on:
+  push:
+    branches: [main]
+  schedule:
+    # 22:17 UTC = 07:17 KST on the following day; scheduled starts may be delayed.
+    - cron: '17 22 * * *'
+  workflow_dispatch:
+concurrency:
+  group: tsw-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pages: read
+    env:
+      TZ: Asia/Seoul
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Refresh news and photo candidates
+        # Initial push also fills an incomplete bank; subsequent code pushes just deploy.
+        run: |
+          if [ "${GITHUB_EVENT_NAME}" != push ] || [ "$(python -c 'import json; print(len(json.load(open("data/photos.json"))))')" -lt 85 ]; then
+            python scripts/update_news.py || echo '::warning::News refresh failed; retaining existing bank.'
+            python scripts/update_photos.py || echo '::warning::Photo refresh failed; retaining existing bank.'
+          fi
+      - name: Test banks and scripts
+        run: |
+          npm test
+          python -m unittest discover -s scripts -p 'test_*.py'
+      - name: Save refreshed public data
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- data/news.json data/photos.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'chore: refresh public study bank'
+            # No force push: if a newer edit arrived, rerun against latest main instead.
+            git push origin HEAD:main
+          fi
+      - name: Prepare static site
+        run: |
+          mkdir -p _site
+          cp index.html .nojekyll _site/
+          cp -r src data _site/
+          rm -f _site/data/photo-seeds.json _site/data/photo-blocklist.json
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4

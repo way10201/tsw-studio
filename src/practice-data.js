@@ -1,3 +1,4 @@
+import {extraReadings,extraEmails,extraEssays,extraSchedules} from './bank-expansion.js';
 // All practice text below is original; not official TOEIC questions.
 export const practiceReadings = [
 ['Community Library Announcement','Welcome to the Greenfield Community Library. Beginning next Monday, our reading room will be open until eight in the evening on weekdays. Visitors can also attend a free workshop on using our online catalog. The workshop will take place in the meeting room on the second floor. Space is limited, so please register at the information desk or visit our website before Friday. We look forward to seeing you.'],
@@ -109,3 +110,8 @@ emails.push(...[
 ['Project Update','Leo Ford, Project Manager','Progress report','We are preparing a progress report for our client. Please send an update about your assigned tasks, including any difficulties you have encountered and ideas for completing the remaining work on schedule.','Describe ONE difficulty and make TWO suggestions.']
 ].map(([title,from,subject,body,directions],i)=>({id:`email-${19+i}`,title,from,subject,body,directions})));
 essays.push(...['Some people prefer learning from books, while others prefer learning from videos. Which do you prefer and why?','Do you agree or disagree that companies should encourage employees to take breaks during the workday?','What is the most important factor when choosing a place to live? Explain your answer.','Should students be required to take classes outside their major? Explain your opinion.','Some people prefer spending money on experiences rather than on material possessions. Which do you prefer?'].map((prompt,i)=>({id:`essay-${16+i}`,prompt})));
+
+practiceReadings.push(...extraReadings);
+emails.push(...extraEmails);
+essays.push(...extraEssays);
+schedules.push(...extraSchedules);
