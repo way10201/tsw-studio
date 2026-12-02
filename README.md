@@ -1,42 +1,46 @@
-# TSW Studio v0.4
-개인용 TOEIC Speaking & Writing 학습 사이트. HTML/CSS/JS + GitHub Pages + GitHub Actions. 외부 DB 및 AI API 없음. 개념·홈·타이머·카드 관리 UI는 v0.3 유지.
+# TSW Studio v0.5
+개인용 TOEIC Speaking & Writing 학습 사이트. HTML/CSS/JS + GitHub Pages + GitHub Actions. Supabase, AI API, 학습 통계, 오답 관리 없음. 모든 문제는 자체 제작 실전형 문제 또는 공개 라이선스 사진/출처가 표시된 뉴스 연습 자료입니다. 공식 기출문제 링크에 의존하지 않습니다.
 
-## 적용 방법 (기존 v0.3 저장소)
-1. 배포 사이트의 Settings에서 JSON 백업을 먼저 내려받습니다. 로컬호스트와 배포 주소는 서로 다른 저장 영역입니다. 기존 `.git` 디렉터리를 유지하세요.
-2. ZIP 속 `tsw-studio/` 안의 파일/폴더를 기존 프로젝트에 복사하고 같은 이름의 파일을 덮어씁니다. **`.github/workflows/pages.yml`** 숨김 폴더까지 복사하세요. 기존 저장소에 다른 Pages 배포 워크플로가 있으면 중복되지 않도록 확인하세요.
-3. 로컬에서 `npm.cmd test` 또는 `npm test`, `npm.cmd start` (또는 `npm start`) → http://localhost:5173. Python 수집 스크립트 테스트는 `py -m unittest discover -s scripts -p "test_*.py"` (Python 설치 시). 자동 수집은 Actions 실행 환경에 맡기므로 로컬 Python은 필수 아님.
-4. GitHub 저장소 Settings → Pages → Build and deployment → Source를 **GitHub Actions**로 변경합니다. 기존 Deploy from a branch 방식으로 두지 않습니다. GitHub Actions 탭에서 워크플로 실행이 허용되어 있는지 확인하세요. 기존 브랜치가 main이 아니라면 workflow의 branch와 ref를 변경해야 합니다.
-5. `git status`로 `.github/workflows/pages.yml` 포함 여부 확인 → `git add .` → `git commit -m "Expand study bank and automate Pages refresh"` → `git push`.
-6. GitHub Actions → Refresh study bank and deploy Pages. 첫 push가 초기 수집·배포를 시작합니다. 필요시 **Run workflow** (main)로 수동 실행. build와 deploy가 모두 성공했는지 확인합니다. GitHub Pages 설정에서 실제 주소 확인.
-7. 매일 한국시간 07:17경 예약 실행(UTC 22:17, 실제 시작은 지연될 수 있음). 초기 사진 수집이 불완전하면 후속 실행마다 부족한 수량을 시도합니다. 공개 저장소에 활동이 없으면 GitHub가 예약 실행을 중단할 수 있습니다.
-8. 수집 결과는 main의 `data/news.json`, `data/photos.json`으로 자동 commit/push되므로 이후 로컬에서 코드를 수정하기 **전에** `git pull --ff-only`로 최신 상태를 가져옵니다. 로컬에 미커밋 변경이 있으면 먼저 커밋하거나 별도 백업 후 충돌을 해결하세요. 워크플로는 force push하지 않습니다. 브랜치 보호/조직 정책이 Actions의 push를 금지하면 오류 로그를 확인하고 설정을 조정하거나 직접 갱신합니다.
+## 기존 v0.4 업데이트 (패치 ZIP)
+1. 배포 사이트 Settings에서 JSON 백업을 내려받으세요. 백업 파일에는 개인 답안 등이 있으므로 공개 저장소에 올리지 마세요.
+2. 기존 `tsw-studio` 폴더에서 `git status`로 미커밋 변경 여부를 확인하고, 깨끗한 상태에서 `git pull --ff-only`를 실행하세요. 충돌이 있으면 강제 초기화하지 말고 먼저 로컬 작업을 보존하세요.
+3. ZIP 안 `tsw-studio/`의 파일·폴더를 기존 프로젝트에 덮어쓰기 복사하세요. `.github/workflows/pages.yml`도 반드시 포함합니다. `.git` 및 기존 `data/photos.json`, `data/news.json`, `data/photo-blocklist.json`, `data/photo-seeds.json`은 그대로 두세요. 이 패치에는 기존 수집 데이터를 덮어쓰는 파일이 없습니다.
+4. `npm test`와 `npm start` (PowerShell 실행 정책 오류 시 `npm.cmd test`, `npm.cmd start`)로 확인하고 http://localhost:5173 에서 화면을 확인하세요.
+5. `git status` → `git add .` → `git commit -m "Finalize TSW Studio v0.5"` → `git push`. GitHub Pages의 Source는 기존처럼 GitHub Actions를 유지하세요.
+6. Push 시 사이트만 배포합니다. 사진/뉴스 수집은 매일 한국시간 07:17경 자동 실행되거나 Actions → Refresh study bank and deploy Pages → Run workflow로 직접 실행할 때만 수행합니다. 429가 나면 반복 실행하지 마세요. 예약 시작 시간은 지연될 수 있습니다.
+7. 배포 사이트 Settings → 문제은행 관리에서 실제 사진 및 뉴스 수량, 최근 수집 시각(UTC), 신규 수량, 오류 원인을 확인하세요. 화면에서 제외한 사진이나 수정한 제시어는 개인 브라우저에만 반영됩니다.
+8. 이후 코드 수정 전 `git pull --ff-only`로 자동 커밋된 자료를 받아오세요.
 
-## 문제은행
-| 자료 | v0.4 기본/목표 | 하루 기본량 |
+## 문제은행 / 일일 기본량
+| 파트 | 기본 자료 | 일일 기본량 |
 | --- | --- | --- |
-| Speaking Part 1 시험형 낭독 | 100개 (기존 24 + 유형별 자체 제작 변형 76) | 2개 |
-| Speaking Part 1 뉴스 낭독 | 기존 2개 + NASA RSS 후보를 최대 100개까지 별도 유지 | 필요 시 다음 |
-| Speaking Part 2 / Writing Part 1 공유 사진 | 기존 15개 + Commons API 수집 후보 85개 목표 (첫 실행 전 실제 15개) | 2개 / 5개 |
-| Speaking Part 4 | 60세트, 유형별 10세트, 총 180문항 | 1세트 |
-| Writing Part 2 | 60개 | 2개 |
-| Writing Part 3 | 60개 | 1개 |
+| S1 | 시험형 낭독 100개 (12개 지문을 새 개별 작성 지문으로 교체), 뉴스 별도 최대 100개 | 2개 |
+| S2 | W1과 공유 사진 최대 100장 목표 (15장 기본 + 자동 수집 후보 최대 85장) | 2장 |
+| S3 | 자체 제작 30세트, 세트당 3문항 | 1세트 |
+| S4 | 60세트, 세트당 3문항 | 1세트 |
+| S5 | 자체 제작 60개 | 1개 |
+| W1 | S2와 공유 사진 | 5장 |
+| W2 | 자체 제작 이메일 60개 | 2개 |
+| W3 | 자체 제작 에세이 60개 | 1개 |
 
-- 날짜별 배정, 다음/이전 문제, 타이머 및 답안 저장 유지. 정적 문제은행은 전부 순환할 때까지 일일 기본량이 겹치지 않도록 배정되며, 반복 학습/추가 문제는 겹칠 수 있습니다. 사진 후보의 추가/교체나 개인 낭독 추가 시 전체 수량·순서가 바뀌므로 날짜 사이의 중복이 발생할 수 있습니다. Speaking Part 2는 당일 Writing Part 1의 처음 두 사진을 공유합니다.
-- 일정표는 여섯 유형의 기존 12세트에 같은 표 데이터에서 질문·정답을 생성한 48세트를 추가했습니다. 이메일/에세이는 자체 제작 연습 문제이며 실제 기출 복제 아님. S3/S5는 외부 문제와 시험 타이머. 개념 페이지와 기존 카드 61개는 변경하지 않았습니다. 추가 카드와 직접 수정한 데이터도 기존 브라우저 저장 키를 유지합니다.
-- 100개 시험형 낭독, 60세트 일정표, 60개 이메일, 60개 에세이는 고정 기본 문제은행입니다. 매일 새로운 문제를 선택하지만 Actions가 AI로 새 문제를 생성하지 않습니다. 텍스트 문제를 추가하려면 `src/practice-data.js`/`src/bank-expansion.js`를 수정하세요. 기존 ID 변경 시 저장 답안 연결이 깨질 수 있습니다.
+정적 문제은행은 기존 문제 ID와 날짜별 순환 및 추가 문제 기능을 유지합니다. 사진 수량/순서 변경이나 개인 제외에 따라 날짜 간 문제 중복이 생길 수 있습니다. S3의 각 질문은 듣기/읽기 후 버튼을 눌러 준비 3초 → 답변 15/15/30초를 진행합니다. S5는 준비 45초 → 답변 60초입니다. S4의 Q10 질문 듣기는 두 번 재생합니다. 음성은 브라우저의 기본 음성 합성을 사용합니다. 기존 개념 설명, Home, Flashcards, Writing 답안 저장 기능은 유지합니다.
 
-## 자동 갱신
-- `scripts/update_news.py`: NASA 보도자료 RSS에 들어 있는 짧은 완결 문장들을 수집, 출처 URL·날짜 표시. 별도의 뉴스 탭에서 읽을 수 있음. 완전한 시험형 각색이 아니며 외부 통신사·저작권 표시 등 일부 패턴을 제외합니다. 정부 자료에도 제3자 저작권 예외가 있을 수 있으므로 출처를 검토하고 문제가 있는 항목은 제거하세요. 기존 자료와 병합하여 최신 최대 100개 유지. 원문: https://www.nasa.gov/rss-feeds/ ; 이용 지침: https://www.nasa.gov/nasa-brand-center/images-and-media/ .
-- `scripts/update_photos.py`: Wikimedia Commons의 파일 검색 API를 사용해 일상 활동 사진 후보를 조회합니다. JPEG, 크기, 제목/설명 키워드, 저작자, 라이선스/원본 링크 및 일부 부적절한 주제 필터를 적용합니다. 이미지 자체를 시각 검수하지 않았으므로 사진 내용·제시어 일치와 라이선스를 사용자가 확인해야 합니다. 기존 15개 제외, 최대 85개 채우고 이후 일요일마다 최대 5개 교체. 첫 실행에서 85개를 확보한다는 보장은 없으며 실패 시 기존 파일 유지. 출처/저자/라이선스 표시, 원본 링크 제공. URL 이미지 로딩은 외부 서버 상태에 따라 실패할 수 있습니다. 부적합한 자동 후보는 `data/photo-blocklist.json`에 후보 ID(예: `commons-12345`) 또는 소문자 파일명(언더스코어 대신 공백)을 추가한 뒤 워크플로를 실행하면 제거합니다. 기존 고정 사진은 `src/practice-data.js`와 `data/photo-seeds.json`을 함께 관리. API 참고: https://commons.wikimedia.org/wiki/Commons:Machine-readable_data .
-- 자동 수집 파일은 GitHub Actions에서 commit/push 후 **같은 워크플로가 정적 사이트를 직접 배포**합니다. 기본 GITHUB_TOKEN으로 한 push는 별도 Pages 빌드를 자동으로 시작하지 않기 때문에 Pages Source를 GitHub Actions로 바꿔야 합니다. 별도 API 키, PAT 또는 DB 키 필요 없음. GitHub 문서: https://docs.github.com/en/actions/concepts/security/github_token , https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site .
-- 네트워크 실패 시 기존 파일을 보존하며, Actions 로그의 경고와 사진 실제 수량을 확인하세요. `data/photos.json`은 초기 빈 배열. 실행 후 수집된 후보만 화면에 추가됩니다. 로컬에서 직접 실행하려면 `python scripts/update_news.py`, `python scripts/update_photos.py` (표준 라이브러리만 사용).
+## 자동 수집 개선
+- Wikimedia Commons: 사무실(15), 쇼핑(15), 식당(15), 교통(10), 작업 현장(10), 야외(15), 교육(10), 정원·가정(10)의 비율을 목표로 검색 그룹을 설정합니다. 기존 사진은 가능한 한 보존하며 새 후보의 카테고리 부족분을 우선합니다. 실제 비율은 API 결과에 따라 달라집니다. 제목/설명에 동작·장소/사물 단서가 있고, JPEG·크기·비율·출처·라이선스 조건을 충족하는 사진만 수집합니다. 인물 없는 풍경, 초상, 일러스트 등은 메타데이터로 제외를 시도하지만 시각적 검수는 하지 않으므로 사용자가 사진/제시어를 확인해야 합니다.
+- 1회 실행당 신규 최대 12장, 그룹별 최대 3장, 그룹당 1회 검색(최대 8회 검색 + 제한된 재시도). 검색 사이 8초 대기. 명시적 User-Agent 및 연락 가능한 저장소 URL, maxlag, Retry-After 처리. 429/503으로 긴 대기 시간이 안내되면 실행을 중단하고 다음 실행에서도 안내 시각 전까지 요청하지 않습니다. 기존 사진을 유지하며, 목표를 채운 후 일요일에 최대 5장씩 교체합니다. 100장을 채우는 시점은 보장되지 않습니다.
+- 뉴스: VOA Learning English의 All About America, Arts & Culture, Education Tips 공식 RSS 링크 및 NASA 보도자료 RSS를 시도합니다. VOA는 제공 피드에서 VOA 제작자 표기가 명시되고 제3자 자료 표지가 없는 경우만 선별합니다. 40–90단어의 완결 문장 위주로 선별하고 출처를 표시합니다. 이는 뉴스 요약 발췌이지 AI로 각색한 시험형 지문이 아닙니다. 뉴스 후보가 없거나 연결 오류가 발생하면 기존 데이터 파일을 유지합니다. 개별 피드의 현재 응답 및 실제 수집량은 첫 Actions 실행에서 확인하세요.
+- `data/refresh-status.json`: 수집 시점 및 결과 자동 기록. Push 시 수집하지 않고 배포만 하며, 예약/수동 실행에서 수집 → 테스트 → 변경 사항 commit/push → 동일 워크플로로 배포합니다. Node 24 기반 GitHub Actions 버전을 사용하도록 checkout v5, setup-node v5, setup-python v6, upload-pages-artifact v4, deploy-pages v5로 변경했습니다. 새 Actions 버전의 실제 동작은 배포 후 확인하세요.
+- 자료는 공개 GitHub Pages에서 제공되므로 공개 라이선스/출처를 유지합니다. 기존 문제은행과 새 질문은 자체 제작이며 실제 ETS 문항을 복제하지 않았습니다.
 
-## 개인 데이터: Supabase 없음
-- `localStorage` (`tsw-studio-v1`): 개인 어휘/만능문장, 수동 등록 지문, 라이팅 답안, 체크리스트 및 랜덤 출제 이력. GitHub로 자동 업로드하지 않음. 기존 저장된 카드는 새 버전에서도 유지.
-- 브라우저 또는 기기를 바꾸면 자동 동기화되지 않음. Settings의 JSON 백업/복원으로 이동. 사이트 저장 영역을 지우거나 시크릿 모드 종료 시 자료가 유실될 수 있으므로 정기 백업 권장. 백업 파일에는 개인 답안이 들어 있으므로 공개 저장소에 올리지 않기.
-- 공개 GitHub 저장소에는 사이트 코드와 공용 문제은행만 포함. ETS 실제 기출은 공식 링크만 제공. AI 첨삭, 오답 학습, 통계, Supabase는 포함하지 않음.
+## 저장과 비용
+- 기존 localStorage 키 `tsw-studio-v1` 그대로 유지. 사용자 카드, 출제 이력, 답안, 체크리스트, 개인 낭독 및 사진 관리 설정을 브라우저에 저장. Settings JSON 백업/복원으로 기기 간 이동 가능. 자동 동기화는 없음. GitHub Pages 무료 공개 저장소 및 Actions 이용 한도 내 무료.
+- 기존 프로젝트의 `data/photos.json`은 자동 수집 후보만 담습니다. 화면의 전체 수량은 기본 사진 15장과 중복을 제외한 수집 사진을 합친 값입니다. Settings에서는 개인 제외 사진을 뺀 사용 가능 수량도 표시합니다.
+- 사이트 개념 콘텐츠와 어휘 데이터는 기존 그대로 유지합니다. 별도의 문제 파일 불러오기 기능은 추가하지 않았습니다. 공식 시험 문제 링크는 화면에서 제거했습니다.
 
-## 검증
-- `npm test`: 10개 단위 테스트 (기존 타이머 프리셋, 데이터 수량/ID, 순환, 공유 사진, 개념, 필터용 자료 구조).
-- `python -m unittest discover -s scripts -p 'test_*.py'`: 4개 모의 자료 기반 단위 테스트. JS 문법 및 Python 컴파일 확인.
-- 이 작업 환경에서 Commons 외부 네트워크 DNS 접속이 실패했으므로 실제 API 수집 수량/이미지 콘텐츠, RSS 실시간 연결, Actions 실행, 배포된 브라우저 환경은 미검증. 첫 워크플로에서 확인할 것. 수집 후보의 이미지·제시어 품질과 라이선스 판단은 자동 필터만으로 보장하지 않음.
+## 테스트와 제한
+- `npm test`: 12개 단위 테스트 통과.
+- `python -m unittest discover -s scripts -p 'test_*.py'`: 9개 모의 자료/HTTP 테스트 통과.
+- Chromium 모의 환경에서 홈, S3/5 타이머 및 전환, Settings 사진 제시어 수정·제외·복원, 공유 사진, 뉴스 탭, 라이팅 답안 및 카드 뒤집기 확인. 브라우저 테스트는 파일 내용을 합친 모의 환경(저장소 및 HTTP 응답 모의)이며, 실제 사이트 접속 및 영구 저장은 미검증.
+- 실제 GitHub Actions 및 외부 RSS/Commons 응답, 사진 내용과 실제 음성 재생은 이 환경에서 검증하지 못했습니다. 배포 후 Actions 로그와 Settings에서 확인하세요.
+
+참고: https://www.mediawiki.org/wiki/API:Etiquette , https://www.mediawiki.org/wiki/Wikimedia_APIs/Rate_limits , https://learningenglish.voanews.com/rssfeeds , https://learningenglish.voanews.com/p/5374.html , https://www.nasa.gov/rss-feeds/ .

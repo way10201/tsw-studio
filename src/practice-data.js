@@ -115,3 +115,6 @@ practiceReadings.push(...extraReadings);
 emails.push(...extraEmails);
 essays.push(...extraEssays);
 schedules.push(...extraSchedules);
+
+import {polishedReadings} from './reading-polish.js';
+for(const r of polishedReadings){const index=practiceReadings.findIndex(x=>x.id===r.id);if(index>=0)practiceReadings[index]=r;}

@@ -12,10 +12,19 @@ from html.parser import HTMLParser
 
 ROOT=Path(__file__).resolve().parents[1]
 API='https://commons.wikimedia.org/w/api.php'
-UA='TSW-Studio/0.4 educational open-source practice bank (Wikimedia Commons API; personal study)'
-# Each pair of keywords must be supported by title or description (heuristic).
-TOPICS=[('people cooking','cook','kitchen'),('people reading books','read','book'),('people working office','work','office'),('students using computers','student','computer'),('people waiting bus','wait','bus'),('people riding bicycles','ride','bicycle'),('people shopping market','shop','market'),('people walking street','walk','street'),('people sitting park','sit','park'),('people gardening','garden','plant'),('watering plants','water','plant'),('people washing dishes','wash','dish'),('people playing tennis','play','tennis'),('people playing basketball','play','basketball'),('people playing musical instruments','play','instrument'),('people at restaurant','people','restaurant'),('people meeting office','meeting','office'),('people at library','people','library'),('people at airport','people','airport'),('people on train','people','train'),('people cleaning street','clean','street'),('people sweeping floor','sweep','floor'),('people repairing bicycle','repair','bicycle'),('people carrying boxes','carry','box'),('people painting wall','paint','wall'),('people taking photographs','take','photograph'),('people standing queue','stand','queue'),('people crossing street','cross','street'),('people working kitchen','work','kitchen'),('people at outdoor market','people','market'),('people walking dog','walk','dog'),('people eating lunch','eat','lunch'),('people writing classroom','write','classroom'),('people studying library','study','library'),('people exercising gym','exercise','gym'),('people hiking trail','hike','trail'),('people rowing boat','row','boat'),('people using laptop','use','laptop'),('people talking table','talk','table'),('people planting trees','plant','tree'),('people cleaning beach','clean','beach'),('people working workshop','work','workshop'),('people baking bread','bake','bread'),('people visiting museum','visit','museum'),('people serving food','serve','food'),('people loading truck','load','truck'),('people at exhibition','people','exhibition'),('people in conference','people','conference'),('people on beach','people','beach'),('people in a classroom','people','classroom'),('people in garden','people','garden'),('people at desk','people','desk'),('people at railway station','people','station'),('people on stairs','people','stairs'),('people at picnic','people','picnic'),('people in workshop','people','workshop'),('people at concert','people','concert'),('people in a shop','people','shop'),('people at cafe','people','cafe'),('people in a kitchen','people','kitchen')]
-BAD=re.compile(r'\b(nud(e|ity)|naked|porn\w*|sex\w*|erotic|autopsy|corpse|dead body|injur\w*|wound\w*|weapon\w*|firearm\w*|military|warfare|battle|protest|riot|arrest\w*|prison|surgery|medical procedure|mugshot|celebrity|logo|diagram|illustration|painting of|drawing of|sculpture|statue|screenshot|poster|cartoon|advertisement)\b',re.I)
+from http_fetch import fetch, Cooldown
+from refresh_status import status, read as read_status
+# Eight everyday TOEIC-style scene groups. Each query requires an action AND an object/location.
+GROUPS={
+'office':(15,[('people working office','work','office'),('people using laptop','use','laptop'),('people reviewing documents','review','document'),('people talking table','talk','table'),('people typing computer','type','computer')]),
+'shopping':(15,[('people shopping market','shop','market'),('people selling vegetables','sell','vegetable'),('people buying fruit','buy','fruit'),('people carrying shopping bags','carry','bag'),('vendors arranging goods','arrange','goods')]),
+'food':(15,[('people cooking kitchen','cook','kitchen'),('people serving food','serve','food'),('people washing dishes','wash','dish'),('people eating lunch','eat','lunch'),('people baking bread','bake','bread')]),
+ 'transport':(10,[('people waiting bus','wait','bus'),('people carrying luggage','carry','luggage'),('people boarding train','board','train'),('people crossing street','cross','street'),('people riding bicycles','ride','bicycle')]),
+ 'worksite':(10,[('people carrying boxes','carry','box'),('people loading truck','load','truck'),('people repairing bicycle','repair','bicycle'),('people painting wall','paint','wall'),('people sweeping floor','sweep','floor')]),
+ 'outdoors':(15,[('people walking park','walk','park'),('people sitting park','sit','park'),('people playing tennis','play','tennis'),('people walking dog','walk','dog'),('people hiking trail','hike','trail')]),
+ 'education':(10,[('people reading books','read','book'),('students using computers','student','computer'),('people writing classroom','write','classroom'),('people studying library','study','library'),('people visiting museum','visit','museum')]),
+ 'home':(10,[('people watering plants','water','plant'),('people planting trees','plant','tree'),('people gardening garden','garden','plant'),('people cleaning floor','clean','floor'),('people setting table','set','table')])}
+BAD=re.compile(r'\b(nud(e|ity)|naked|porn\w*|sex\w*|erotic|autopsy|corpse|dead body|injur\w*|wound\w*|weapon\w*|firearm\w*|military|warfare|battle|protest|riot|arrest\w*|prison|surgery|medical procedure|mugshot|celebrity|logo|diagram|illustration|painting of|drawing of|sculpture|statue|screenshot|poster|cartoon|advertisement|portrait|headshot|selfie|passport photo|group photo|posed|collage|montage|map|flag|landscape|aerial view|drone view|animal portrait|fashion model|award ceremony)\b',re.I)
 class Plain(HTMLParser):
     def __init__(self): super().__init__(convert_charrefs=True);self.parts=[]
     def handle_data(self,s): self.parts.append(s)
@@ -38,7 +47,7 @@ def candidate(page,words,today):
     if not file or BAD.search(text+' '+cat) or not all(matches(w,text) for w in words):return None
     # Require the filename itself to match at least one keyword and not just metadata.
     if not any(matches(w,title) for w in words):return None
-    if ii.get('mime')!='image/jpeg' or ii.get('width',0)<600 or ii.get('height',0)<400 or ii.get('width',0)/max(1,ii.get('height',0))>3.0:return None
+    if ii.get('mime')!='image/jpeg' or ii.get('width',0)<600 or ii.get('height',0)<400 or not 0.72<=ii.get('width',0)/max(1,ii.get('height',0))<=2.2:return None
     license=v('LicenseShortName');license_url=v('LicenseUrl');author=v('Artist');restrictions=v('Restrictions');
     if restrictions.casefold() not in ('','none','no restrictions') or not author or len(author)>300:return None
     accepted=re.fullmatch(r'CC BY(?:-SA)? (?:2\.0|2\.5|3\.0|4\.0)',license) or license in ('CC0','CC0 1.0','Public domain')
@@ -51,35 +60,57 @@ def candidate(page,words,today):
 
 def request(query):
     params=dict(action='query',format='json',formatversion=2,generator='search',gsrnamespace=6,gsrsearch=query+' filetype:bitmap',gsrlimit=35,prop='imageinfo',iiprop='url|size|mime|sha1|extmetadata',iiurlwidth=640,iiextmetadatafilter='Artist|LicenseShortName|LicenseUrl|ImageDescription|Categories|Restrictions',iiextmetadatalanguage='en',maxlag=5)
-    req=Request(API+'?'+urlencode(params),headers={'User-Agent':UA,'Accept':'application/json'})
-    with urlopen(req,timeout=30) as r: data=json.loads(r.read(12_000_000))
-    if 'error' in data:raise RuntimeError(data['error'].get('code','API error'))
+    data=json.loads(fetch(API+'?'+urlencode(params),'application/json',limit=12_000_000))
+    if 'error' in data:
+        code=data['error'].get('code','API error')
+        if code in ('maxlag','ratelimited'):raise Cooldown(60,code)
+        raise RuntimeError(code)
     return data.get('query',{}).get('pages',[])
 
+def category(p):
+    if p.get('category') in GROUPS:return p['category']
+    text=' '.join([p.get('file',''),*p.get('words',[])])
+    for k,(_,topics) in GROUPS.items():
+        if any(matches(w1,text) and matches(w2,text) for _,w1,w2 in topics):return k
+    return 'unclassified'
+
 def main():
-    today=dt.date.today().isoformat();now=dt.date.today();seeds=read('photo-seeds.json');old=read('photos.json');blocked={str(x).casefold() for x in read('photo-blocklist.json')};old=[p for p in old if p['id'].casefold() not in blocked and key(p['file']) not in blocked];capacity=100-len(seeds);need=max(0,capacity-len(old));
-    # Replace up to five oldest collected photos on Sundays; do not refresh twice that day.
-    if need==0 and now.weekday()==6 and not any(p.get('added')==today for p in old):need=5
-    if not need:print(f'Photo bank: {len(seeds)+len(old)}/100; no refresh due.');write('photos.json',old);return
-    used_files={key(p['file']) for p in seeds+old};used_hashes={p.get('sha1') for p in old if p.get('sha1')};used_ids={p['id'] for p in old};new=[];errors=0
-    # Rotate topic starting point by week, limit requests and balance topics.
-    shift=(now.toordinal()//7)%len(TOPICS);topics=TOPICS[shift:]+TOPICS[:shift];
-    for topic,w1,w2 in topics:
+    now=dt.date.today();today=now.isoformat();seeds=read('photo-seeds.json');old=read('photos.json');blocked={key(str(x)) for x in read('photo-blocklist.json')};old=[p for p in old if key(p['id']) not in blocked and key(p['file']) not in blocked]
+    capacity=100-len(seeds);old=old[:capacity];need=max(0,capacity-len(old));rotate=not need and now.weekday()==6 and not any(p.get('added')==today for p in old)
+    need=min(12,need) if need else (5 if rotate else 0)
+    prior=read_status().get('photos',{});cool=prior.get('retry_until','')
+    if cool:
+        try:
+            if dt.datetime.fromisoformat(cool)>dt.datetime.now(dt.timezone.utc):
+                write('photos.json',old);print('::warning::Commons cooldown still active; existing bank retained.');return
+        except ValueError:pass
+    if not need:
+        write('photos.json',old);status('photos',state='no_refresh',count=len(seeds)+len(old),added=0,message='No refresh due');return
+    counts={k:0 for k in GROUPS}
+    for p in seeds+old:
+        k=category(p)
+        if k in counts:counts[k]+=1
+    used_files={key(p['file']) for p in seeds+old};used_hashes={p.get('sha1') for p in old if p.get('sha1')};used_ids={p['id'] for p in seeds+old};new=[];errors=[];retry_until=''
+    # One query per group, max eight requests (plus at most one bounded retry per request).
+    # Rotate action keywords daily; groups with the largest proportional deficit come first.
+    order=sorted(GROUPS,key=lambda k:(counts[k]/GROUPS[k][0],k))
+    for k in order:
         if len(new)>=need:break
-        try: pages=request(topic);errors=0
+        _,topics=GROUPS[k];topic,w1,w2=topics[now.toordinal()%len(topics)]
+        try:pages=request(topic)
+        except Cooldown as exc:
+            errors.append(str(exc));retry_until=(dt.datetime.now(dt.timezone.utc)+dt.timedelta(seconds=exc.seconds)).isoformat();print(f'::warning::Commons cooling down: {exc}');break
         except Exception as exc:
-            print(f'::warning::Commons query failed: {exc}',file=sys.stderr);errors+=1
-            if errors>=3:break
-            time.sleep(2);continue
+            errors.append(str(exc));print(f'::warning::Commons query failed: {exc}');break
         found=0
         for page in pages:
             p=candidate(page,(w1,w2),today)
-            if not p or p['id'] in used_ids or p['id'].casefold() in blocked or key(p['file']) in used_files or key(p['file']) in blocked or (p['sha1'] and p['sha1'] in used_hashes):continue
-            new.append(p);used_ids.add(p['id']);used_files.add(key(p['file']));used_hashes.add(p['sha1']);found+=1
-            if len(new)>=need or found>=4:break
-        time.sleep(0.65)
-    # Keep existing material on partial failure. Evict only when a replacement exists.
-    bank=(old+new)[-capacity:];write('photos.json',bank);print(f'Collected {len(new)} candidates; total {len(seeds)+len(bank)}/100.')
-    if len(bank)<capacity:print('::warning::Photo bank not full; future scheduled runs will attempt to fill remaining slots.')
-    if not new:print('::warning::No new eligible photos; existing bank retained.')
+            if not p or p['id'] in used_ids or key(p['id']) in blocked or key(p['file']) in used_files or key(p['file']) in blocked or (p['sha1'] and p['sha1'] in used_hashes):continue
+            p['category']=k;new.append(p);used_ids.add(p['id']);used_files.add(key(p['file']));used_hashes.add(p['sha1']);found+=1;counts[k]+=1
+            if len(new)>=need or found>=3:break
+        if len(new)<need:time.sleep(8)
+    bank=(old+new)[-capacity:];write('photos.json',bank)
+    total=len(seeds)+len(bank);result='partial' if errors or total<100 else 'ok';status('photos',state=result,count=total,added=len(new),message='; '.join(errors) or ('More candidates needed' if total<100 else 'Bank ready'),retry_until=retry_until)
+    print(f'Collected {len(new)} candidates; total {total}/100.')
+    if total<100:print('::warning::Photo bank not full; future scheduled runs will attempt to fill remaining slots.')
 if __name__=='__main__':main()
