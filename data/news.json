@@ -1,0 +1,17 @@
+[
+  {
+    "id": "news-nasa-streaming-20260810",
+    "title": "NASA expands access to science programming",
+    "date": "2026-08-10",
+    "text": "NASA announced an expansion of its streaming service in August 2026. The agency plans to make its live programming available through additional streaming platforms, allowing more viewers to follow space missions and scientific events. People interested in these programs can also visit NASA’s official website to find information about ways to watch. The expansion offers another opportunity for audiences to learn about space exploration from home.",
+    "source": "NASA 보도자료 기반 자체 작성 연습 지문",
+    "sourceUrl": "https://www.nasa.gov/news-release/nasa-debuts-on-discovery-coming-soon-to-hbo-max/"
+  },
+  {
+    "id": "news-smithsonian-visitor",
+    "title": "Planning a museum visit",
+    "text": "Visitors planning a trip to Washington, D.C., can explore the Smithsonian National Museum of Natural History without paying an admission fee. The museum provides visitor information online, including guidance about facilities and security. Checking this information before arriving can help visitors make the most of their time. Travelers may also want to review the museum’s current exhibitions and decide which areas they would like to see first.",
+    "source": "Smithsonian 공식 방문 안내 기반 자체 작성 연습 지문",
+    "sourceUrl": "https://naturalhistory.si.edu/visit"
+  }
+]
