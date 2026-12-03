@@ -446,5 +446,39 @@
     "added": "2026-12-03",
     "sha1": "eb00142d2ca086f9f45b9b0ebb36755efacfcb61",
     "review": "auto-candidate"
+  },
+  {
+    "id": "commons-154058301",
+    "file": "A charwoman who cleans buses sweeping the floor of a bus 8d32921v (cropped).jpg",
+    "author": "Esther Bubley",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:A_charwoman_who_cleans_buses_sweeping_the_floor_of_a_bus_8d32921v_(cropped).jpg",
+    "words": [
+      "sweep",
+      "floor"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:A_charwoman_who_cleans_buses_sweeping_the_floor_of_a_bus_8d32921v_(cropped).jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d6/A_charwoman_who_cleans_buses_sweeping_the_floor_of_a_bus_8d32921v_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-04",
+    "sha1": "3152f97482f8e54ac3a33fa7a58cbf214f3d9814",
+    "review": "auto-candidate",
+    "category": "worksite"
+  },
+  {
+    "id": "commons-23085843",
+    "file": "Baking bread. (5518030199).jpg",
+    "author": "Jules Morgan from Montreal, Canada",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "words": [
+      "bake",
+      "bread"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Baking_bread._(5518030199).jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Baking_bread._%285518030199%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-04",
+    "sha1": "a74bc6a166dc318d55e40a8963c15de4e1ca9bfe",
+    "review": "auto-candidate",
+    "category": "food"
   }
 ]
