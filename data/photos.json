@@ -480,5 +480,90 @@
     "sha1": "a74bc6a166dc318d55e40a8963c15de4e1ca9bfe",
     "review": "auto-candidate",
     "category": "food"
+  },
+  {
+    "id": "commons-14329747",
+    "file": "People walking in Gladstone Park - geograph.org.uk - 1579708.jpg",
+    "author": "Peter Smyly",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "words": [
+      "walk",
+      "park"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:People_walking_in_Gladstone_Park_-_geograph.org.uk_-_1579708.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2f/People_walking_in_Gladstone_Park_-_geograph.org.uk_-_1579708.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-05",
+    "sha1": "3187c348264aa16051a51e2589a85b26fe98d6f9",
+    "review": "auto-candidate",
+    "category": "outdoors"
+  },
+  {
+    "id": "commons-27984700",
+    "file": "Walking in Central Park NY.JPG",
+    "author": "Jared Kofsky",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "words": [
+      "walk",
+      "park"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Walking_in_Central_Park_NY.JPG",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/61/Walking_in_Central_Park_NY.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-05",
+    "sha1": "99b8ea96f2b20e774d5475c025e42d74367f7300",
+    "review": "auto-candidate",
+    "category": "outdoors"
+  },
+  {
+    "id": "commons-133419114",
+    "file": "Walking a dog in Brockwell Park - geograph.org.uk - 4975808.jpg",
+    "author": "DS Pugh",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "words": [
+      "walk",
+      "park"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Walking_a_dog_in_Brockwell_Park_-_geograph.org.uk_-_4975808.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/46/Walking_a_dog_in_Brockwell_Park_-_geograph.org.uk_-_4975808.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-05",
+    "sha1": "b399c65436d978b2281a32756e92608a853cccad",
+    "review": "auto-candidate",
+    "category": "outdoors"
+  },
+  {
+    "id": "commons-14270039",
+    "file": "Crowds shopping at Borough market, south London - geograph.org.uk - 1522109.jpg",
+    "author": "Andy F",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "words": [
+      "shop",
+      "market"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Crowds_shopping_at_Borough_market,_south_London_-_geograph.org.uk_-_1522109.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Crowds_shopping_at_Borough_market%2C_south_London_-_geograph.org.uk_-_1522109.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-05",
+    "sha1": "1e1a4fcb6571a06b4c6e3ddaeb709fc8ce1eed0e",
+    "review": "auto-candidate",
+    "category": "shopping"
+  },
+  {
+    "id": "commons-51972426",
+    "file": "September 2009, Back at the de-watering plant (5202014446).jpg",
+    "author": "USEPA Environmental-Protection-Agency",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:September_2009,_Back_at_the_de-watering_plant_(5202014446).jpg",
+    "words": [
+      "water",
+      "plant"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:September_2009,_Back_at_the_de-watering_plant_(5202014446).jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/cc/September_2009%2C_Back_at_the_de-watering_plant_%285202014446%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-05",
+    "sha1": "ada0083b73fd845fbbe6283225923c1c6725a3ab",
+    "review": "auto-candidate",
+    "category": "home"
   }
 ]
