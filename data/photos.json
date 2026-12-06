@@ -565,5 +565,73 @@
     "sha1": "ada0083b73fd845fbbe6283225923c1c6725a3ab",
     "review": "auto-candidate",
     "category": "home"
+  },
+  {
+    "id": "commons-96292087",
+    "file": "Serving food to striking workers, February 1919 (MOHAI 5430).jpg",
+    "author": "Webster & Stevens",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Serving_food_to_striking_workers,_February_1919_(MOHAI_5430).jpg",
+    "words": [
+      "serve",
+      "food"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Serving_food_to_striking_workers,_February_1919_(MOHAI_5430).jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Serving_food_to_striking_workers%2C_February_1919_%28MOHAI_5430%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-06",
+    "sha1": "7cc0ce3d9d8bdc8ed60be6c0d7599af11df032e6",
+    "review": "auto-candidate",
+    "category": "food"
+  },
+  {
+    "id": "commons-5487459",
+    "file": "John Rusek memorial tree planting group 2008.jpg",
+    "author": "Scott Haines for Ristesson",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:John_Rusek_memorial_tree_planting_group_2008.jpg",
+    "words": [
+      "plant",
+      "tree"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:John_Rusek_memorial_tree_planting_group_2008.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0b/John_Rusek_memorial_tree_planting_group_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-06",
+    "sha1": "3ad836714309c78271d9d946cab49d1315f12b3d",
+    "review": "auto-candidate",
+    "category": "home"
+  },
+  {
+    "id": "commons-45820037",
+    "file": "Tree planting in penchikaldina.jpg",
+    "author": "Ajith Choudary",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "words": [
+      "plant",
+      "tree"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Tree_planting_in_penchikaldina.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Tree_planting_in_penchikaldina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-06",
+    "sha1": "efb0328b20c61cb79f08e8ef5519760ff19fddf6",
+    "review": "auto-candidate",
+    "category": "home"
+  },
+  {
+    "id": "commons-150077844",
+    "file": "Tree planting kaduna state.jpg",
+    "author": "Abike25",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "words": [
+      "plant",
+      "tree"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Tree_planting_kaduna_state.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Tree_planting_kaduna_state.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-06",
+    "sha1": "c3fc2faf758da89db14032c3e3d24861b4a933ff",
+    "review": "auto-candidate",
+    "category": "home"
   }
 ]
