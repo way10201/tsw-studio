@@ -633,5 +633,90 @@
     "sha1": "c3fc2faf758da89db14032c3e3d24861b4a933ff",
     "review": "auto-candidate",
     "category": "home"
+  },
+  {
+    "id": "commons-13614953",
+    "file": "Fruit and Vedge Shop Lower Middle Street - geograph.org.uk - 928406.jpg",
+    "author": "Sarah Smith",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "words": [
+      "buy",
+      "fruit"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Fruit_and_Vedge_Shop_Lower_Middle_Street_-_geograph.org.uk_-_928406.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Fruit_and_Vedge_Shop_Lower_Middle_Street_-_geograph.org.uk_-_928406.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-07",
+    "sha1": "c35a8f7fdd49b4239502707413f877306fae7f78",
+    "review": "auto-candidate",
+    "category": "shopping"
+  },
+  {
+    "id": "commons-19042541",
+    "file": "Secretary Charles G. Abbot Playing Tennis.jpg",
+    "author": "Unknown author Unknown author",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Secretary_Charles_G._Abbot_Playing_Tennis.jpg",
+    "words": [
+      "play",
+      "tennis"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Secretary_Charles_G._Abbot_Playing_Tennis.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/80/Secretary_Charles_G._Abbot_Playing_Tennis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-07",
+    "sha1": "17c9e492db1662018cf855a31c212e76fb2df24d",
+    "review": "auto-candidate",
+    "category": "outdoors"
+  },
+  {
+    "id": "commons-22352851",
+    "file": "Playing tennis (2554270013).jpg",
+    "author": "Photographic Collection from Australia",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "words": [
+      "play",
+      "tennis"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Playing_tennis_(2554270013).jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/45/Playing_tennis_%282554270013%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-07",
+    "sha1": "0d3dc61dc80e41ddde5a29fb6cb2db0c66d97e26",
+    "review": "auto-candidate",
+    "category": "outdoors"
+  },
+  {
+    "id": "commons-26259312",
+    "file": "StateLibQld 2 298199 Patrick Hughes of England playing tennis against an Australian opponent, 1933.jpg",
+    "author": "Contributor(s): Queensland Newspapers Pty. Ltd.",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:StateLibQld_2_298199_Patrick_Hughes_of_England_playing_tennis_against_an_Australian_opponent,_1933.jpg",
+    "words": [
+      "play",
+      "tennis"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:StateLibQld_2_298199_Patrick_Hughes_of_England_playing_tennis_against_an_Australian_opponent,_1933.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f5/StateLibQld_2_298199_Patrick_Hughes_of_England_playing_tennis_against_an_Australian_opponent%2C_1933.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-07",
+    "sha1": "87689a2734fbe1ddbd89d1489d08d6e1036009f7",
+    "review": "auto-candidate",
+    "category": "outdoors"
+  },
+  {
+    "id": "commons-7912800",
+    "file": "People thronging for boarding at NDLS.jpg",
+    "author": "Jay.Here at English Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "words": [
+      "board",
+      "train"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:People_thronging_for_boarding_at_NDLS.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/02/People_thronging_for_boarding_at_NDLS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-07",
+    "sha1": "ab9ca3d272df70c84f80b9dfde54e8007ec55a83",
+    "review": "auto-candidate",
+    "category": "transport"
   }
 ]
