@@ -905,5 +905,22 @@
     "sha1": "27e2d1d3b3881f63026fc33c6f61c8590fa5c2b4",
     "review": "auto-candidate",
     "category": "home"
+  },
+  {
+    "id": "commons-152831903",
+    "file": "Walking in the road, Victoria Park Avenue - geograph.org.uk - 6730099.jpg",
+    "author": "Stephen Craven",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "words": [
+      "walk",
+      "park"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Walking_in_the_road,_Victoria_Park_Avenue_-_geograph.org.uk_-_6730099.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Walking_in_the_road%2C_Victoria_Park_Avenue_-_geograph.org.uk_-_6730099.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-10",
+    "sha1": "8df88c40184945a8fbd42fe7a3821c2a67afe180",
+    "review": "auto-candidate",
+    "category": "outdoors"
   }
 ]
