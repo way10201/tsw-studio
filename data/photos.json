@@ -922,5 +922,39 @@
     "sha1": "8df88c40184945a8fbd42fe7a3821c2a67afe180",
     "review": "auto-candidate",
     "category": "outdoors"
+  },
+  {
+    "id": "commons-150077845",
+    "file": "Tree planting kaduna.jpg",
+    "author": "Abike25",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "words": [
+      "plant",
+      "tree"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Tree_planting_kaduna.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Tree_planting_kaduna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-11",
+    "sha1": "922854b0609d9ee8c0e30f20df0d82219b8ca795",
+    "review": "auto-candidate",
+    "category": "home"
+  },
+  {
+    "id": "commons-158211917",
+    "file": "Mahathir Mohamad and Joko Widodo planting tree.jpg",
+    "author": "Indonesian Embassy Kuala Lumpur",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Mahathir_Mohamad_and_Joko_Widodo_planting_tree.jpg",
+    "words": [
+      "plant",
+      "tree"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Mahathir_Mohamad_and_Joko_Widodo_planting_tree.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/43/Mahathir_Mohamad_and_Joko_Widodo_planting_tree.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-11",
+    "sha1": "b00395439be26ceb8b3eef04038b8b3de8fdec16",
+    "review": "auto-candidate",
+    "category": "home"
   }
 ]

@@ -1,16 +1,16 @@
 {
   "news": {
-    "at": "2026-12-10T10:25:29+00:00",
+    "at": "2026-12-11T11:35:40+00:00",
     "state": "partial",
     "count": 2,
     "added": 0,
-    "message": "VOA Learning English · All About America: 0 candidates; VOA Learning English · Arts & Culture: 0 candidates; VOA Learning English · Education Tips: 0 candidates; NASA 보도자료: 0 candidates"
+    "message": "VOA Learning English · All About America: 0 candidates; VOA Learning English · Arts & Culture: 0 candidates; VOA Learning English · Education Tips: 0 candidates; NASA 보도자료: HTTP 429; retry after 60s"
   },
   "photos": {
-    "at": "2026-12-10T10:26:40+00:00",
+    "at": "2026-12-11T11:36:53+00:00",
     "state": "partial",
-    "count": 71,
-    "added": 1,
+    "count": 73,
+    "added": 2,
     "message": "More candidates needed",
     "retry_until": ""
   }
