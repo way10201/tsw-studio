@@ -956,5 +956,39 @@
     "sha1": "b00395439be26ceb8b3eef04038b8b3de8fdec16",
     "review": "auto-candidate",
     "category": "home"
+  },
+  {
+    "id": "commons-36438367",
+    "file": "SLNSW 21988 Billy Worth playing tennis taken for JC Williamson.jpg",
+    "author": "Sam Hood",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:SLNSW_21988_Billy_Worth_playing_tennis_taken_for_JC_Williamson.jpg",
+    "words": [
+      "play",
+      "tennis"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:SLNSW_21988_Billy_Worth_playing_tennis_taken_for_JC_Williamson.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7f/SLNSW_21988_Billy_Worth_playing_tennis_taken_for_JC_Williamson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-12",
+    "sha1": "94c6842e06e685c6737caa2df8048f3a3c1c5b74",
+    "review": "auto-candidate",
+    "category": "outdoors"
+  },
+  {
+    "id": "commons-36438391",
+    "file": "SLNSW 22001 Billy Worth playing tennis taken for JC Williamson.jpg",
+    "author": "Sam Hood",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:SLNSW_22001_Billy_Worth_playing_tennis_taken_for_JC_Williamson.jpg",
+    "words": [
+      "play",
+      "tennis"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:SLNSW_22001_Billy_Worth_playing_tennis_taken_for_JC_Williamson.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/SLNSW_22001_Billy_Worth_playing_tennis_taken_for_JC_Williamson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-12",
+    "sha1": "78195a9e74e1ec99dc78ecca14043e4f17e7c064",
+    "review": "auto-candidate",
+    "category": "outdoors"
   }
 ]
