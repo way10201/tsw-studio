@@ -990,5 +990,107 @@
     "sha1": "78195a9e74e1ec99dc78ecca14043e4f17e7c064",
     "review": "auto-candidate",
     "category": "outdoors"
+  },
+  {
+    "id": "commons-81728260",
+    "file": "Group of people crossing the street downtown, Seattle, ca 1917-ca 1920 (SEATTLE 4289).jpg",
+    "author": "Guy Scott",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Group_of_people_crossing_the_street_downtown,_Seattle,_ca_1917-ca_1920_(SEATTLE_4289).jpg",
+    "words": [
+      "cross",
+      "street"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Group_of_people_crossing_the_street_downtown,_Seattle,_ca_1917-ca_1920_(SEATTLE_4289).jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/Group_of_people_crossing_the_street_downtown%2C_Seattle%2C_ca_1917-ca_1920_%28SEATTLE_4289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-13",
+    "sha1": "4f90366d66617b76748aa7563a7567b776b9981b",
+    "review": "auto-candidate",
+    "category": "transport"
+  },
+  {
+    "id": "commons-114412186",
+    "file": "People crossing as atram passes in Upper Hanover Street - geograph.org.uk - 3081388.jpg",
+    "author": "Basher Eyre",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "words": [
+      "cross",
+      "street"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:People_crossing_as_atram_passes_in_Upper_Hanover_Street_-_geograph.org.uk_-_3081388.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/People_crossing_as_atram_passes_in_Upper_Hanover_Street_-_geograph.org.uk_-_3081388.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-13",
+    "sha1": "ca16be85bde3a5422401a7f58319cbddfaaff08c",
+    "review": "auto-candidate",
+    "category": "transport"
+  },
+  {
+    "id": "commons-126486645",
+    "file": "High Street Rail Crossing, Lincoln - geograph.org.uk - 4114840.jpg",
+    "author": "David Dixon",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "words": [
+      "cross",
+      "street"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:High_Street_Rail_Crossing,_Lincoln_-_geograph.org.uk_-_4114840.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/00/High_Street_Rail_Crossing%2C_Lincoln_-_geograph.org.uk_-_4114840.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-13",
+    "sha1": "95eff2ec138d54d23418b79350a0e9d6457687c8",
+    "review": "auto-candidate",
+    "category": "transport"
+  },
+  {
+    "id": "commons-14321925",
+    "file": "Walking the Dog - geograph.org.uk - 1563377.jpg",
+    "author": "Peter McDermott",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "words": [
+      "walk",
+      "dog"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Walking_the_Dog_-_geograph.org.uk_-_1563377.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Walking_the_Dog_-_geograph.org.uk_-_1563377.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-13",
+    "sha1": "d116ee58abe9f940e566112de4687542835c26da",
+    "review": "auto-candidate",
+    "category": "outdoors"
+  },
+  {
+    "id": "commons-107529812",
+    "file": "Walking the dog in All Saints Churchyard - geograph.org.uk - 2328354.jpg",
+    "author": "Basher Eyre",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "words": [
+      "walk",
+      "dog"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Walking_the_dog_in_All_Saints_Churchyard_-_geograph.org.uk_-_2328354.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/11/Walking_the_dog_in_All_Saints_Churchyard_-_geograph.org.uk_-_2328354.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-13",
+    "sha1": "5b8355339b87abc2d3df665ae42dfdc6dadc78e5",
+    "review": "auto-candidate",
+    "category": "outdoors"
+  },
+  {
+    "id": "commons-163086054",
+    "file": "Cleaning and recycling (4976627643).jpg",
+    "author": "USFWS Mountain Prairie",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Cleaning_and_recycling_(4976627643).jpg",
+    "words": [
+      "clean",
+      "floor"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Cleaning_and_recycling_(4976627643).jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Cleaning_and_recycling_%284976627643%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "added": "2026-12-13",
+    "sha1": "a248c8c31395de8b5d2f73e774fa2e8a6c3a0c72",
+    "review": "auto-candidate",
+    "category": "home"
   }
 ]
