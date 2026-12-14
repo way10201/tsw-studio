@@ -44,3 +44,32 @@
 - 실제 GitHub Actions 및 외부 RSS/Commons 응답, 사진 내용과 실제 음성 재생은 이 환경에서 검증하지 못했습니다. 배포 후 Actions 로그와 Settings에서 확인하세요.
 
 참고: https://www.mediawiki.org/wiki/API:Etiquette , https://www.mediawiki.org/wiki/Wikimedia_APIs/Rate_limits , https://learningenglish.voanews.com/rssfeeds , https://learningenglish.voanews.com/p/5374.html , https://www.nasa.gov/rss-feeds/ .
+
+## v0.6 — Flashcards
+- Shared decks: S2/W1 (photos), S3/S5/W3 (opinions), S4 (schedules), W2 (email); legacy S1 cards remain available.
+- Each group: 단어 (word), 어휘·구문 (phrase), 만능문장 (sentence), or all types. Choose all parts to review everything.
+- Sequential, random 10/20/30/50, or full shuffle. Mark known/missed after revealing the answer; combine missed-only with either order.
+- Existing localStorage key, IDs and backups are preserved. Legacy single-word vocabulary cards are automatically split on load/restore; use Edit to correct their type. Backup JSON in Settings before upgrading. Existing duplicates are retained; new duplicates within a shared group/type are rejected.
+- Apply this patch to the existing repository; keep `.git`, `data`, and all other files. Run `npm test`, then commit and push.
+
+## v0.7 — Flashcards & Pronunciation (2026-12-08)
+
+### 적용 방법
+1. 기존 사이트 Settings → JSON 백업을 먼저 진행합니다.
+2. 이 ZIP 안 `tsw-studio` 폴더의 내용을 기존 프로젝트 루트에 덮어씁니다. `.git`, `.github`, `data`, `scripts`, `server.mjs`, `index.html` 등 나머지 기존 파일은 유지하세요. ZIP은 전체 사이트가 아닌 v0.6용 패치입니다.
+3. VSCode PowerShell에서 `npm.cmd test` → `npm.cmd start`를 실행한 뒤 `http://localhost:5173/#flashcards`에 접속합니다.
+4. 실제 음성 재생 및 개인 카드 데이터를 확인한 후 GitHub에 commit/push 합니다. 로컬 사이트와 GitHub Pages의 localStorage는 분리됩니다. 필요하면 기존 사이트의 JSON 백업을 로컬 Settings에서 복원합니다.
+
+### 변경 사항
+- 사진 묘사(S2/W1), 답변·의견(S3/S5/W3), 일정표(S4), 이메일(W2)의 4개 그룹 × 단어·어휘 / 만능문장 2개 유형. 그룹 복수 선택 지원.
+- 첨부 `토익 SW 어휘.docx`의 개인 노트 및 영상 자막에서 선별·교정한 600개 항목과 기존 이메일 개념에서 보충한 19개 표현을 기본 데이터로 제공합니다. 전 자막을 그대로 옮긴 것이 아니라 암기용 선별 자료입니다. Writing Part 2 전용 자막 구간은 없어 일반 어휘에서 관련 표현을 재분류하고 기존 이메일 개념을 활용했습니다.
+- 새 브라우저의 기본 데이터는 기존 기본 카드와 합치고 동일 영어/그룹/유형 중복을 제외한 657개입니다. 기존 브라우저에서는 개인 카드 수에 따라 다릅니다.
+- 순차 / 랜덤(10/20/30/50/100/전체), 전체 / 오답 / 미학습, 한→영 / 영→한 / 방향 랜덤.
+- 카드 학습 및 관리 목록에서 영어 발음 듣기. 브라우저 Web Speech API, 미국 영어 음성 우선, 보통(1.0) / 느리게(0.75) 속도. 한→영에서는 정답 공개 후 재생 가능. 별도 API 키 없음. 실제 음성 및 가용 여부는 OS·브라우저·설치된 음성에 의존합니다.
+- 기존 localStorage 키 및 사용자 카드 ID/암기 기록 유지. v0.7 최초 로드 또는 구형 백업 복원 시 word→vocab 통합 및 기본 데이터 병합. 동일 영어/그룹/유형의 기존 카드를 우선 보존합니다. 기존 S1 카드는 플래시카드에서 제외하되 백업 JSON의 `archivedReadingCards`에 보존합니다. S1 실전 낭독은 유지합니다. 한 번 이전 후 삭제한 새 기본 카드는 다시 추가하지 않습니다.
+- 신규 카드 및 기존 카드 모두 검색/추가/수정/삭제 가능. 초기 자료를 다시 가져오는 별도 기능은 없습니다.
+
+### 검증 및 제한
+- 기존 전체 프로젝트에 패치를 합쳐 `npm test` 17개 통과.
+- Chromium에서 소스 파일을 메모리 내 테스트용 번들로 결합하고 localStorage, fetch, 음성 합성을 모의하여 그룹·유형 필터, 방향·랜덤, 오답/미학습, 발음 호출의 영어 텍스트/언어/속도, 카드 CRUD, 저장 후 재초기화 확인. 이 환경에서 실제 localhost 접속이 차단되어 실서버 경로 및 실제 음성 출력은 검증하지 못했습니다.
+- 실제 GitHub Pages 배포, 사용자의 개인 저장 데이터, 설치된 음성은 검증하지 않았습니다. 로컬 테스트 후 배포하세요. 영상 기반 표현이 포함되므로 공개 저장소에 배포할 경우 자료의 이용 권한을 별도로 확인하세요.
